@@ -1,0 +1,261 @@
+:root {
+  --color1: rgb(234, 234, 234);
+  --color2: rgb(35, 35, 35);
+}
+
+@font-face {
+  font-family: "Audi-ExtNormal";
+  src: url("../fonts/AudiType-ExtendedNormal.woff2");
+}
+
+@font-face {
+  font-family: "Audi-WideBold";
+  src: url("../fonts/AudiType-WideBold.woff2");
+}
+
+@font-face {
+  font-family: "Audi-WideNormal";
+  src: url("../fonts/AudiType-WideNormal.woff2");
+}
+
+body {
+  font-family: "Audi-WideNormal", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Audi-ExtNormal", sans-serif;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.button {
+  background: none;
+  padding: 15px 120px;
+  border: none;
+  color: var(--color2);
+}
+
+.button-outline-light {
+	border: 1px solid var(--color1);
+	color: var(--color1);
+}
+
+.button-outline-dark {
+	border: 1px solid var(--color2);
+	color: var(--color2);
+}
+
+.button-bg-dark {
+	background-color: var(--color2);
+	color: var(--color1);
+}
+
+/* NAVBAR */
+
+.main-navbar .offcanvas.offcanvas-top {
+  height: auto;
+}
+
+@media (min-width: 992px) {
+  .main-navbar .offcanvas.offcanvas-top {
+    height: fit-content;
+  }
+}
+
+.main-navbar .navbar-nav {
+  margin: 20px;
+}
+
+@media (min-width: 992px) {
+  .main-navbar .navbar-nav {
+    margin: 0px;
+  }
+}
+
+.main-navbar .navbar-toggler {
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.main-navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.main-navbar .nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0px;
+  border-bottom: 1px solid var(--color1);
+}
+
+@media (min-width: 992px) {
+  .main-navbar .nav-link {
+    border-bottom: none;
+    padding: 10px 20px !important;
+  }
+}
+
+.main-navbar .toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.main-navbar .toolbar button {
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  text-align: left;
+  gap: 10px;
+}
+
+.main-navbar .toolbar img {
+  display: block;
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.main-navbar .toolbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.8rem;
+}
+
+
+.main-navbar .v-line{
+    width: 1px;
+    height: 30px;
+    background-color: var(--color2);
+}
+
+/* SLIDER */
+
+.slider video{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(.3);
+}
+
+.slider .content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    z-index: 10;
+    color: var(--color1);
+    text-shadow: 0 0 5px var(--color2);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    transform: translate(-50%, -50%);
+}
+
+/* TOPICS */
+.topics{
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.topics h2{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 1.3rem;
+}
+
+.topics .card{
+    border: none;
+    cursor: pointer;
+}
+
+.topics .card:hover img{
+    filter: brightness(.5);
+}
+
+.spec{
+    font-size: .5rem;
+    opacity: .9;
+    margin-top: 30px;
+}
+
+/* FOOTER */
+
+footer{
+    padding-bottom: 70px;
+    padding-top: 30px;
+}
+
+footer a{
+    text-decoration: none;
+    color: var(--color1);
+}
+
+footer .social{
+    list-style-type: none;
+    margin: 0;padding: 0;
+    display: flex;
+    justify-content: end;
+    gap: 40px;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+footer .accordion-button:not(.collapsed){
+    background: none;
+    box-shadow: none;
+    color: white;
+}
+
+footer .accordion-button:focus{
+    box-shadow: none;
+}
+
+footer .accordion-button::after{
+    filter: grayscale(100%);
+}
+
+footer .accordion-item{
+    background: none;
+    border: none;
+    border-radius: 0 !important;
+}
+
+footer .accordion-item button{
+    font-size: 1.4rem;
+    background-color: var(--color2);
+}
+
+footer .accordion-item ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    padding-left: 30px;
+    font-size: .8rem;
+    line-height: 40px;
+}
+
+footer .lang-dropdown .btn-secondary{
+    background: none;
+    border: none;
+    font-size: .8rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
